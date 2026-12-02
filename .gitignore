@@ -1,0 +1,27 @@
+# --- Output di compilazione ---
+build/
+*.o
+*.d
+*.elf
+*.map
+*.gba
+
+# --- Test compilati ---
+boardtest
+hosttest
+
+# --- Salvataggi e stati dell'emulatore (mGBA, VBA, ecc.) ---
+*.sav
+*.ss[0-9]
+*.sgm
+*.state
+
+# --- macOS ---
+.DS_Store
+._*
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*~
